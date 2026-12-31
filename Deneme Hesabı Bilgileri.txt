@@ -1,0 +1,9 @@
+yonetici@ornek.com	Yönetici	Kızılay
+kizilay@ornek.com	Personel	Kızılay
+esenboga@ornek.com	Personel	Esenboğa
+konya@ornek.com		Personel	Konya
+kadikoy@ornek.com	Personel	Kadıköy
+ayse@ornek.com		Müşteri	
+mehmet@ornek.com	Müşteri	
+zeynep@ornek.com	Müşteri	
+emre@ornek.com		Müşteri		21 yaşında, yaş kuralını göstermek için
